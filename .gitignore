@@ -5,6 +5,10 @@ __pycache__/
 
 # C extensions
 *.so
+*.json
+*.csv
+*.xlsx
+
 
 # Distribution / packaging
 .Python
@@ -135,6 +139,7 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+*.env
 .env
 .envrc
 .venv
